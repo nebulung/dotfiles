@@ -8,20 +8,20 @@
 # ID 1
 rounded = 2
 border_width = 1
-background_color = #111E26 100
-border_color = #16232B 100
+background_color = #1C1B19 100
+border_color = #45433E 100
 
 # ID 2
 rounded = 2
 border_width = 1
-background_color = #0E1316 100
-border_color = #16232B 100
+background_color = #262522 100
+border_color = #45433E 100
 
 # ID 3
 rounded = 2
 border_width = 1
-background_color = #0f1b23 100
-border_color = #16232B 100
+background_color = #312F2C 100
+border_color = #45433E 100
 
 # Panel
 panel_monitor = 2
