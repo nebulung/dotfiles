@@ -27,8 +27,9 @@ link mpd.conf "$HOME/.mpdconf"
 link ncmpcpp "$CFG/ncmpcpp"
 # desktop pieces
 link tint2rc "$CFG/tint2/tint2rc"
-link conkyrc "$CFG/conky/conky.conf"
-link compton.conf "$CFG/picom/picom.conf"
+link conky.conf "$CFG/conky/conky.conf"
+link picom.conf "$CFG/picom/picom.conf"
+link fastfetch "$CFG/fastfetch"
 # window managers
 case "${1:-all}" in
   openbox|all) link openbox-otukka "$CFG/openbox" ;;

@@ -25,8 +25,9 @@ The installer symlinks configs into `~/.config` (and `~/.bashrc`,
 | `openbox-otukka/` | Openbox config and theme |
 | `pekwm/` | PekWM config and theme |
 | `tint2rc` | tint2 panel |
-| `conkyrc` | Conky system monitor |
-| `compton.conf` | compositor (picom reads this format) |
+| `conky.conf` | Conky system monitor (Lua syntax) |
+| `picom.conf` | compositor |
+| `fastfetch/` | system summary (neofetch successor) |
 | `mpv.conf`, `mpd.conf`, `ncmpcpp/` | media |
 | `micro/` | micro editor |
 | `bin/` | small scripts |
@@ -35,7 +36,7 @@ The installer symlinks configs into `~/.config` (and `~/.bashrc`,
 
 ## Notes
 
-- `compton.conf` is installed as picom's config; picom is compton's
-  maintained successor and reads the same syntax.
+- compton and neofetch configs were retired in favor of picom and
+  fastfetch, their maintained successors.
 - Colors are moving to the [Srcery](https://github.com/srcery-colors)
   palette.
